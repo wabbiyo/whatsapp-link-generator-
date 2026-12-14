@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WhatsApp Link Generator: Create a wa.me Link with Message (Free)</title>
+<meta name="description" content="Free WhatsApp link generator. Create a wa.me link with a pre-filled message and a QR code in seconds. No sign-up, works for WhatsApp and WhatsApp Business.">
+<meta property="og:title" content="Free WhatsApp Link Generator (wa.me link + QR code)">
+<meta property="og:description" content="Create a WhatsApp chat link with a pre-filled message and QR code in seconds. Free, no sign-up.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+:root{--g:#25d366;--gd:#128c3e;--ink:#111814;--mut:#5d6963;--bg:#f4f6f1;--card:#fff;--line:#e3e8e2}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:32px 16px 64px}
+header .pill{display:inline-block;background:#e6f7ec;color:var(--gd);font-weight:600;font-size:13px;padding:4px 12px;border-radius:99px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:14px 0 10px}h2{font-size:24px;margin:40px 0 10px}h3{font-size:18px;margin:22px 0 6px}
+.lead{font-size:18px;color:var(--mut);margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px rgba(17,24,20,.06)}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 6px}
+.row{display:grid;grid-template-columns:120px 1fr;gap:10px}
+input,textarea{width:100%;font:inherit;padding:12px;border:1px solid #cfd8d1;border-radius:12px;background:#fff}
+textarea{min-height:90px;resize:vertical}
+.hint{font-size:13px;color:var(--mut);margin-top:4px}
+.out{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.out input{flex:1 1 260px;background:#f1f8f3;font-weight:600}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:12px;padding:12px 18px;cursor:pointer;background:var(--g);color:#fff;text-decoration:none;display:inline-block}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid #cfd8d1}
+#qr{margin-top:18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#qrbox{background:#fff;padding:10px;border:1px solid var(--line);border-radius:12px;width:182px;height:182px}#qrbox img{display:block;width:160px;height:160px;image-rendering:pixelated}
+.err{color:#c0392b;font-size:14px;min-height:20px;margin-top:6px}
+.ex{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.ex code{background:#f1f4ef;padding:2px 6px;border-radius:6px;word-break:break-all}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}summary{font-weight:600;cursor:pointer}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
+a{color:var(--gd)}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<span class="pill">Free tool · No sign-up</span>
+<h1>WhatsApp Link Generator</h1>
+<p class="lead">This free WhatsApp link generator creates a wa.me link with your number and a pre-filled message, plus a QR code you can print. Anyone who taps the link opens a chat with you straight away, without saving your number.</p>
+</header>
+
+<section class="card" aria-label="WhatsApp link generator">
+<div class="row">
+<div><label for="cc">Country code</label><input id="cc" inputmode="numeric" value="91" aria-describedby="cch"><div id="cch" class="hint">Digits only, e.g. 91, 1, 44</div></div>
+<div><label for="ph">WhatsApp number</label><input id="ph" inputmode="tel" placeholder="98765 43210"><div class="hint">Without the country code or a leading 0</div></div>
+</div>
+<label for="msg">Pre-filled message (optional)</label>
+<textarea id="msg" placeholder="Hi! I'd like to know more about your products."></textarea>
+<div class="out">
+<button id="gen" type="button">Generate link</button>
+</div>
+<div id="err" class="err" role="alert"></div>
+<div class="out" id="res" hidden>
+<input id="link" readonly aria-label="Your WhatsApp link">
+<button id="copy" type="button">Copy link</button>
+<a id="test" class="btn ghost" target="_blank" rel="noopener">Test it</a>
+</div>
+<div id="qr" hidden><div id="qrbox"></div><div><b>QR code</b><br><span class="hint">Right-click or long-press to save. Print it on menus, shop counters, flyers and packaging.</span><br><br><a id="dlqr" class="btn ghost" download="whatsapp-qr.gif">Download QR</a></div></div>
+</section>
+
+<h2>How to create a WhatsApp link</h2>
+<p>You can create a WhatsApp link in three steps with the generator above:</p>
+<ol>
+<li>Enter your country code and WhatsApp number. Use the number exactly as it is registered on WhatsApp.</li>
+<li>Type a message your customers will send to you, like "Hi, I want to book a table". This is optional, but it tells you what the chat is about.</li>
+<li>Click <b>Generate link</b>, then copy the link or download the QR code.</li>
+</ol>
+<p>Put the link on your Instagram bio, Google Business Profile, email signature, website buttons or ads. Put the QR code on printed material so people can scan it with their phone camera.</p>
+
+<h2>What is a wa.me link?</h2>
+<p>A wa.me link is WhatsApp's official click-to-chat link. It looks like <code>https://wa.me/919876543210</code>. When someone opens it, WhatsApp starts a chat with that number on their phone, or on WhatsApp Web on a computer. Add <code>?text=</code> and your message to pre-fill the first message, which is what this tool does for you.</p>
+
+<h3>Examples by business type</h3>
+<div class="ex"><b>Restaurant:</b> "Hi, I'd like to book a table for 4 tonight." <br><code>https://wa.me/919876543210?text=Hi%2C%20I'd%20like%20to%20book%20a%20table%20for%204%20tonight.</code></div>
+<div class="ex"><b>Clinic:</b> "Hi, I want to book an appointment with the doctor."</div>
+<div class="ex"><b>Online store:</b> "Hi, I have a question about my order."</div>
+<div class="ex"><b>Salon:</b> "Hi, do you have a slot this Saturday?"</div>
+
+<h2>Tips to get more chats from your WhatsApp link</h2>
+<ul>
+<li>Use a pre-filled message that matches the page or ad the link sits on, so you know where each chat came from.</li>
+<li>Say when you reply, for example "We reply within 10 minutes, 9 am to 7 pm".</li>
+<li>If several people answer chats, use one business number with a shared inbox instead of passing one phone around.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<details><summary>Is this WhatsApp link generator free?</summary><p>Yes. It's free, needs no sign-up and doesn't store your number. The link is created in your browser.</p></details>
+<details><summary>Does a wa.me link work with WhatsApp Business?</summary><p>Yes. It works with both the WhatsApp app and the WhatsApp Business app, and with numbers connected to the WhatsApp Business API.</p></details>
+<details><summary>Why doesn't my WhatsApp link open a chat?</summary><p>Check that the number has the right country code, no leading 0, no spaces or plus sign, and that the number is actually registered on WhatsApp.</p></details>
+<details><summary>Can I change the message after sharing the link?</summary><p>No. The message is part of the link. Create a new link with the new message and replace the old one.</p></details>
+
+<footer>
+<p>Want a WhatsApp button on your website instead of a plain link? Try the <a href="https://wabbiyo.com/chat-widget/">WhatsApp chat widget</a> from <a href="https://wabbiyo.com/">Wabbiyo</a>, with office hours, a pre-filled message and a shared team inbox for replies.</p>
+<p>Free tool, open source. WhatsApp is a trademark of Meta. This tool is not affiliated with Meta.</p>
+</footer>
+</div>
+<script src="qrcode.js"></script>
+<script>
+const $=id=>document.getElementById(id);let qr=null;
+function build(){
+  const cc=$('cc').value.replace(/\D/g,''),ph=$('ph').value.replace(/\D/g,'').replace(/^0+/,''),m=$('msg').value.trim();
+  $('err').textContent='';
+  if(!cc||!ph||(cc+ph).length<8){$('err').textContent='Please enter a valid country code and WhatsApp number.';return}
+  const url='https://wa.me/'+cc+ph+(m?'?text='+encodeURIComponent(m):'');
+  $('link').value=url;$('test').href=url;$('res').hidden=false;
+  if(window.qrcode){const q=qrcode(0,'M');q.addData(url);q.make();const src=q.createDataURL(4,2);
+    $('qrbox').innerHTML='<img src="'+src+'" alt="WhatsApp QR code" width="160" height="160">';$('dlqr').href=src;$('qr').hidden=false}
+}
+$('gen').addEventListener('click',build);
+['ph','msg','cc'].forEach(i=>$(i).addEventListener('keydown',e=>{if(e.key==='Enter'&&i!=='msg')build()}));
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('link').value)}catch(e){$('link').select();document.execCommand('copy')}$('copy').textContent='Copied!';setTimeout(()=>$('copy').textContent='Copy link',1500)});
+</script>
+</body>
+</html>
